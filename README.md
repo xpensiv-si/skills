@@ -16,3 +16,5 @@ npm i -g xpensiv-mcp
 ```
 
 or connect the hosted server at `https://xpensiv.si/mcp` with `Authorization: Bearer xpk_...`.
+
+To strip AI co-author and "Generated with/by" lines from your commit messages, enable the repo hook once with `git config core.hooksPath .githooks`.
